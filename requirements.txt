@@ -1,0 +1,7 @@
+crewai
+crewai_tools
+PyPDF2
+fastapi
+uvicorn
+python-multipart
+python-dotenv
